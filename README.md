@@ -101,28 +101,28 @@ Quiz-App/
 ## Screenshots
 
 ### Main Menu
-![Main Menu](screenshots/main-menu.png)
+![Main Menu](screenshots/main-menu.PNG)
 
 ### Category Selection
-![Category Selection](screenshots/category_selection.png)
+![Category Selection](screenshots/category_selection.PNG)
 
 ### Quiz Confirmation & Timer Settings
-![Quiz Confirmation & Timer Settings](screenshots/quiz-setup.png)
+![Quiz Confirmation & Timer Settings](screenshots/quiz-setup.PNG)
 
 ### Quiz Gameplay
-![Quiz Gameplay](screenshots/quiz-gameplay.png)
+![Quiz Gameplay](screenshots/quiz-gameplay.PNG)
 
 ### Question Management
-![Question Management](screenshots/question-management.png)
+![Question Management](screenshots/question-management.PNG)
 
 ### Statistics
-![Statistics](screenshots/statistics.png)
+![Statistics](screenshots/statistics.PNG)
 
 ### Search Results
-![Search Results](screenshots/search-results.png)
+![Search Results](screenshots/search-results.PNG)
 
 ### Data Management
-![Data Management](screenshots/data-management.png)
+![Data Management](screenshots/data-management.PNG)
 
 ## Installation
 
