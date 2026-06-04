@@ -1,0 +1,132 @@
+[
+    {
+        "id": 1,
+        "question": "Which keyword is used to define a function in Python?",
+        "category": "Python",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "func",
+            "B": "define",
+            "C": "def",
+            "D": "function"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 2,
+        "question": "What data type is returned by input() in Python?",
+        "category": "Python",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "int",
+            "B": "float",
+            "C": "bool",
+            "D": "str"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 3,
+        "question": "Which symbol is used for comments in Python?",
+        "category": "Python",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "//",
+            "B": "#",
+            "C": "/*",
+            "D": "--"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 4,
+        "question": "What is the output of print(type(10))?",
+        "category": "Python",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "<class 'int'>",
+            "B": "int",
+            "C": "integer",
+            "D": "<int>"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 5,
+        "question": "Which collection type is ordered and mutable?",
+        "category": "Python",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "tuple",
+            "B": "set",
+            "C": "list",
+            "D": "frozenset"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 6,
+        "question": "What does len('Python') return?",
+        "category": "Python",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "5",
+            "B": "6",
+            "C": "7",
+            "D": "Error"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 7,
+        "question": "Which statement is used to handle exceptions?",
+        "category": "Python",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "catch",
+            "B": "handle",
+            "C": "try",
+            "D": "error"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 8,
+        "question": "What is the output of len([1, 2, 3, 4])?",
+        "category": "Python",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "Error"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 9,
+        "question": "What is the result of 2 ** 3?",
+        "category": "Python",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "6",
+            "B": "8",
+            "C": "9",
+            "D": "16"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 10,
+        "question": "Which keyword creates a generator?",
+        "category": "Python",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "yield",
+            "B": "return",
+            "C": "async",
+            "D": "lambda"
+        },
+        "answer": "A"
+    }
+]

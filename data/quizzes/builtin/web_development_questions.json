@@ -1,0 +1,132 @@
+[
+    {
+        "id": 1,
+        "question": "What does HTTP stand for?",
+        "category": "Web Development",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "HyperText Transfer Protocol",
+            "B": "HighText Transfer Protocol",
+            "C": "HyperText Transmission Protocol",
+            "D": "HighText Transmission Protocol"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 2,
+        "question": "Which HTTP method retrieves data?",
+        "category": "Web Development",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "GET",
+            "B": "POST",
+            "C": "PUT",
+            "D": "DELETE"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 3,
+        "question": "Which status code means 'Not Found'?",
+        "category": "Web Development",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "404",
+            "B": "403",
+            "C": "401",
+            "D": "400"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 4,
+        "question": "Which status code means 'Unauthorized'?",
+        "category": "Web Development",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "200",
+            "B": "301",
+            "C": "401",
+            "D": "500"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 5,
+        "question": "Which HTML tag creates a hyperlink?",
+        "category": "Web Development",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "<link>",
+            "B": "<a>",
+            "C": "<href>",
+            "D": "<url>"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 6,
+        "question": "Which CSS property changes text color?",
+        "category": "Web Development",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "font-color",
+            "B": "text-color",
+            "C": "color",
+            "D": "foreground"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 7,
+        "question": "Which HTML element is used for the largest heading?",
+        "category": "Web Development",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "<heading>",
+            "B": "<h6>",
+            "C": "<head>",
+            "D": "<h1>"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 8,
+        "question": "What does REST stand for?",
+        "category": "Web Development",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "Representational State Transfer",
+            "B": "Remote State Transfer",
+            "C": "Resource State Technology",
+            "D": "Representation Service Transfer"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 9,
+        "question": "Which status code indicates an internal server error?",
+        "category": "Web Development",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "404",
+            "B": "301",
+            "C": "500",
+            "D": "403"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 10,
+        "question": "Which HTTP method is typically idempotent?",
+        "category": "Web Development",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "POST",
+            "B": "PATCH",
+            "C": "PUT",
+            "D": "CONNECT"
+        },
+        "answer": "C"
+    }
+]

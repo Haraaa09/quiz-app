@@ -1,0 +1,136 @@
+{
+    "next_id": 11,
+    "questions": [
+        {
+            "id": 1,
+            "question": "What does HTTP stand for?",
+            "category": "Web Development",
+            "difficulty": "Easy",
+            "choices": {
+                "A": "HyperText Transfer Protocol",
+                "B": "HighText Transfer Protocol",
+                "C": "HyperText Transmission Protocol",
+                "D": "HighText Transmission Protocol"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 2,
+            "question": "Which HTTP method is commonly used to retrieve data from an API?",
+            "category": "Web Development",
+            "difficulty": "Easy",
+            "choices": {
+                "A": "GET",
+                "B": "POST",
+                "C": "PUT",
+                "D": "DELETE"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 3,
+            "question": "Which status code means 'Not Found'?",
+            "category": "Web Development",
+            "difficulty": "Easy",
+            "choices": {
+                "A": "404",
+                "B": "403",
+                "C": "401",
+                "D": "400"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 4,
+            "question": "What does SQL stand for?",
+            "category": "Databases",
+            "difficulty": "Easy",
+            "choices": {
+                "A": "Structured Query Language",
+                "B": "Simple Query Language",
+                "C": "System Query Language",
+                "D": "Server Query Language"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 5,
+            "question": "Which keyword is used to define a function in Python?",
+            "category": "Python",
+            "difficulty": "Easy",
+            "choices": {
+                "A": "func",
+                "B": "define",
+                "C": "def",
+                "D": "function"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 6,
+            "question": "What data type is returned by input() in Python?",
+            "category": "Python",
+            "difficulty": "Medium",
+            "choices": {
+                "A": "int",
+                "B": "float",
+                "C": "bool",
+                "D": "str"
+            },
+            "answer": "D"
+        },
+        {
+            "id": 7,
+            "question": "Which SQL clause is used to filter records?",
+            "category": "Databases",
+            "difficulty": "Medium",
+            "choices": {
+                "A": "ORDER BY",
+                "B": "GROUP BY",
+                "C": "WHERE",
+                "D": "LIMIT"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 8,
+            "question": "Which HTTP status code means 'Unauthorized'?",
+            "category": "Web Development",
+            "difficulty": "Medium",
+            "choices": {
+                "A": "200",
+                "B": "301",
+                "C": "401",
+                "D": "500"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 9,
+            "question": "What is the output of Python: len([1, 2, 3, 4])?",
+            "category": "Python",
+            "difficulty": "Hard",
+            "choices": {
+                "A": "3",
+                "B": "4",
+                "C": "5",
+                "D": "Error"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 10,
+            "question": "Which SQL JOIN returns only the matching rows from both tables?",
+            "category": "Databases",
+            "difficulty": "Hard",
+            "choices": {
+                "A": "LEFT JOIN",
+                "B": "RIGHT JOIN",
+                "C": "FULL JOIN",
+                "D": "INNER JOIN"
+            },
+            "answer": "D"
+        }
+    ]
+}
+

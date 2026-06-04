@@ -1,0 +1,132 @@
+[
+    {
+        "id": 1,
+        "question": "What does IP stand for?",
+        "category": "Computer Networks",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "Internet Protocol",
+            "B": "Internal Process",
+            "C": "Internet Process",
+            "D": "Information Protocol"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 2,
+        "question": "What does DNS do?",
+        "category": "Computer Networks",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "Encrypts traffic",
+            "B": "Translates domain names to IP addresses",
+            "C": "Routes packets",
+            "D": "Stores passwords"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 3,
+        "question": "Which protocol is connectionless?",
+        "category": "Computer Networks",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "TCP",
+            "B": "FTP",
+            "C": "UDP",
+            "D": "HTTP"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 4,
+        "question": "How many layers are in the OSI model?",
+        "category": "Computer Networks",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "5",
+            "B": "6",
+            "C": "7",
+            "D": "8"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 5,
+        "question": "Which protocol is used for secure web browsing?",
+        "category": "Computer Networks",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "HTTP",
+            "B": "HTTPS",
+            "C": "FTP",
+            "D": "SMTP"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 6,
+        "question": "Which device forwards packets between networks?",
+        "category": "Computer Networks",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "Hub",
+            "B": "Switch",
+            "C": "Router",
+            "D": "Repeater"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 7,
+        "question": "Which port is commonly used by HTTP?",
+        "category": "Computer Networks",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "21",
+            "B": "25",
+            "C": "80",
+            "D": "443"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 8,
+        "question": "Which protocol establishes reliable connections?",
+        "category": "Computer Networks",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "UDP",
+            "B": "ICMP",
+            "C": "TCP",
+            "D": "ARP"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 9,
+        "question": "Which OSI layer handles routing?",
+        "category": "Computer Networks",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "Transport",
+            "B": "Network",
+            "C": "Session",
+            "D": "Data Link"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 10,
+        "question": "What is the default subnet mask for a Class C network?",
+        "category": "Computer Networks",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "255.0.0.0",
+            "B": "255.255.0.0",
+            "C": "255.255.255.0",
+            "D": "255.255.255.255"
+        },
+        "answer": "C"
+    }
+]

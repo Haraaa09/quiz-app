@@ -1,0 +1,132 @@
+[
+    {
+        "id": 1,
+        "question": "What does SQL stand for?",
+        "category": "Databases",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "Structured Query Language",
+            "B": "Simple Query Language",
+            "C": "System Query Language",
+            "D": "Server Query Language"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 2,
+        "question": "Which SQL command retrieves data?",
+        "category": "Databases",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "INSERT",
+            "B": "SELECT",
+            "C": "UPDATE",
+            "D": "DELETE"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 3,
+        "question": "Which key uniquely identifies a record?",
+        "category": "Databases",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "Foreign Key",
+            "B": "Composite Key",
+            "C": "Primary Key",
+            "D": "Unique Key"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 4,
+        "question": "Which SQL clause is used to filter records?",
+        "category": "Databases",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "ORDER BY",
+            "B": "GROUP BY",
+            "C": "WHERE",
+            "D": "LIMIT"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 5,
+        "question": "Which command adds a new row?",
+        "category": "Databases",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "INSERT",
+            "B": "ADD",
+            "C": "APPEND",
+            "D": "CREATE"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 6,
+        "question": "Which function counts rows?",
+        "category": "Databases",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "SUM",
+            "B": "COUNT",
+            "C": "AVG",
+            "D": "TOTAL"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 7,
+        "question": "Which clause sorts results?",
+        "category": "Databases",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "WHERE",
+            "B": "GROUP BY",
+            "C": "ORDER BY",
+            "D": "HAVING"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 8,
+        "question": "Which SQL JOIN returns only matching rows?",
+        "category": "Databases",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "LEFT JOIN",
+            "B": "RIGHT JOIN",
+            "C": "FULL JOIN",
+            "D": "INNER JOIN"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 9,
+        "question": "What does ACID stand for in databases?",
+        "category": "Databases",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "Atomicity, Consistency, Isolation, Durability",
+            "B": "Access, Control, Integrity, Data",
+            "C": "Atomic, Concurrent, Indexed, Durable",
+            "D": "Active, Consistent, Internal, Data"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 10,
+        "question": "Which normal form removes transitive dependencies?",
+        "category": "Databases",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "1NF",
+            "B": "2NF",
+            "C": "3NF",
+            "D": "BCNF"
+        },
+        "answer": "C"
+    }
+]

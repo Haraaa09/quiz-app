@@ -1,0 +1,132 @@
+[
+    {
+        "id": 1,
+        "question": "Which keyword declares a variable in JavaScript?",
+        "category": "JavaScript",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "var",
+            "B": "int",
+            "C": "string",
+            "D": "dim"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 2,
+        "question": "Which symbol is used for single-line comments?",
+        "category": "JavaScript",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "#",
+            "B": "--",
+            "C": "//",
+            "D": "/*"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 3,
+        "question": "Which company developed JavaScript?",
+        "category": "JavaScript",
+        "difficulty": "Easy",
+        "choices": {
+            "A": "Microsoft",
+            "B": "Netscape",
+            "C": "Google",
+            "D": "IBM"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 4,
+        "question": "What is the result of typeof 'Hello'?",
+        "category": "JavaScript",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "text",
+            "B": "char",
+            "C": "string",
+            "D": "object"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 5,
+        "question": "Which method adds an element to the end of an array?",
+        "category": "JavaScript",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "push()",
+            "B": "append()",
+            "C": "add()",
+            "D": "insert()"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 6,
+        "question": "Which keyword creates a block-scoped variable?",
+        "category": "JavaScript",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "var",
+            "B": "let",
+            "C": "global",
+            "D": "constvar"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 7,
+        "question": "What is the output of Boolean(0)?",
+        "category": "JavaScript",
+        "difficulty": "Medium",
+        "choices": {
+            "A": "true",
+            "B": "false",
+            "C": "0",
+            "D": "undefined"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 8,
+        "question": "Which method converts JSON text into an object?",
+        "category": "JavaScript",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "JSON.convert()",
+            "B": "JSON.parse()",
+            "C": "JSON.stringify()",
+            "D": "JSON.object()"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 9,
+        "question": "What is a closure in JavaScript?",
+        "category": "JavaScript",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "A closed browser tab",
+            "B": "A function with access to its outer scope",
+            "C": "A loop statement",
+            "D": "A private variable"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 10,
+        "question": "Which queue handles Promise callbacks?",
+        "category": "JavaScript",
+        "difficulty": "Hard",
+        "choices": {
+            "A": "Render Queue",
+            "B": "Callback Queue",
+            "C": "Microtask Queue",
+            "D": "Stack Queue"
+        },
+        "answer": "C"
+    }
+]
